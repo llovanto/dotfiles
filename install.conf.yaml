@@ -1,0 +1,22 @@
+- defaults:
+    link:
+      create: true
+      relink: true
+
+- link:
+    ~/.config/home-manager: home-manager
+    ~/.config/nvim: nvim
+    ~/.gitconfig:
+    ~/.p10k.zsh:
+    ~/.tmux.conf:
+    ~/.tmux/tmuxline: tmux/tmuxline
+    ~/.vimrc:
+    ~/.wezterm.lua:
+
+- clean: ['~']
+
+- shell:
+    - 
+      command: home-manager/install.sh
+      stdin: true
+      stdout: true

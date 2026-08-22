@@ -1,0 +1,27 @@
+[user]
+	name = Anton Frolov
+	email = antonylovanto@gmail.com
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge --skip -- %f
+	process = git-lfs filter-process --skip
+[alias]
+	graph = log --graph --decorate --oneline
+[init]
+	defaultBranch = main
+[color]
+	ui = auto
+[diff]
+    tool = vscode
+	submodule = log
+[difftool "vscode"]
+    cmd = code --wait --diff $LOCAL $REMOTE
+[merge]
+	conflictStyle = zdiff3
+    tool = vscode
+[mergetool "vscode"]
+    cmd = code --wait $MERGED
+[submodule]
+	recurse = true
+[status]
+	submoduleSummary = 1

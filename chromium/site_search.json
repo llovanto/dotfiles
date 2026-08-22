@@ -1,0 +1,17 @@
+[
+    {
+        "name": "GitHub",
+        "keyword": "gh",
+        "url": "https://github.com/search?q=%s"
+    },
+    {
+        "name": "Yandex Maps",
+        "keyword": "maps",
+        "url": "https://yandex.ru/maps/?text=%s"
+    },
+    {
+        "name": "YouTube",
+        "keyword": "youtube",
+        "url": "https://www.youtube.com/results?search_query=%s"
+    }
+]

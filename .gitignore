@@ -1,0 +1,5 @@
+shell/secret_env_vars.sh
+btop/btop.log
+*.zwc
+.DS_STORE
+Brewfile.lock.json
