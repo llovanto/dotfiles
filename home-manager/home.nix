@@ -20,6 +20,7 @@
     pkgs.btop
     pkgs.bun
     pkgs.claude-code
+    pkgs.codex
     pkgs.curl
     pkgs.dive
     pkgs.duf
