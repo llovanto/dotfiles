@@ -15,6 +15,7 @@
   home.packages = [
     pkgs._1password-cli
     pkgs.acme-sh
+    pkgs.awscli2
     pkgs.bat
     pkgs.bat-extras.batman
     pkgs.btop
