@@ -7,7 +7,7 @@ then
     echo "Install nix? (y/n)" && read YN && [[ "$YN" == "y" ]] || exit 0
     sh <(curl -L https://nixos.org/nix/install) --yes $(if [[ "$(uname)" == "Darwin" ]]; then echo; else echo "--daemon"; fi)
 else
-    nix-channel --add https://github.com/nix-community/home-manager/archive/release-25.11.tar.gz home-manager
+    nix-channel --add https://github.com/nix-community/home-manager/archive/master.tar.gz home-manager
     nix-channel --update
     if [[ "$(uname)" != "Darwin" ]]; then
         sed -Ei "s/(home.username = )\"lovanto\"/\1\"$(whoami)\"/" ~/.config/home-manager/home.nix
