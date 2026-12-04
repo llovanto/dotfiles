@@ -1,7 +1,7 @@
 { config, lib, pkgs, ... }:
 
 {
-  home.stateVersion = "25.11";
+  home.stateVersion = "27.05";
 
   home.username = "lovanto";
   home.homeDirectory = "/${if pkgs.stdenv.isLinux then "home" else "Users"}/${config.home.username}";
@@ -20,6 +20,7 @@
     pkgs.bat-extras.batman
     pkgs.btop
     pkgs.bun
+    pkgs.cargo
     pkgs.claude-code
     pkgs.codex
     pkgs.curl
@@ -51,6 +52,7 @@
     pkgs.nodejs
     pkgs.pandoc
     pkgs.posting
+    pkgs.pueue
     pkgs.pup
     pkgs.pv
     (pkgs.python314.withPackages(ps: with ps; [ requests ]))
@@ -58,6 +60,7 @@
     pkgs.ripgrep
     pkgs.rsync
     pkgs.ruff
+    pkgs.rustc
     pkgs.sd
     pkgs.seashells
     pkgs.shadowsocks-rust
